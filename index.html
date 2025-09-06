@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeesu Quote Library</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="particles" id="particles-js"></div>
+    <div class="wrapper">
+        <div class="quote-box">
+            <div class="quote-icon">
+                <i class="fas fa-quote-left"></i>
+            </div>
+            <h1>Zeesu Quotes Library</h1>
+            <div class="separator"></div>
+            <p id="quote">Click below to receive your daily dose of wisdom.</p>
+            <button onclick="generateQuote()">
+                <span class="btn-text">Generate Quote</span>
+                <span class="btn-icon">
+                    <i class="fas fa-magic"></i>
+                </span>
+            </button>
+            <div class="social-share">
+                <button class="twitter-btn" onclick="shareOnTwitter()">
+                    <i class="fab fa-twitter"></i>
+                </button>
+                <button class="copy-btn" onclick="copyQuote()">
+                    <i class="fas fa-copy"></i>
+                </button>
+            </div>
+
+            <div>
+                <p class="zeesu">
+                    Created by Zeesu Royalist&nbsp;
+                    <a href="https://www.google.com/search?q=zeesu+royalist" target="_blank">Link</a>
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
